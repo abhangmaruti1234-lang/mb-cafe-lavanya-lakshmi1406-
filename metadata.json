@@ -1,0 +1,6 @@
+{
+  "name": "MB's Cafe",
+  "description": "MB's Cafe in Chakan, Maharashtra — warm neighbourhood cafe experience with full Marathi & English menu, gallery, celebrations, opening hours, and table reservation enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
